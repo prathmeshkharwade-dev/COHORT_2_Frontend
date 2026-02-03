@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+
+main{
+    height: 100%;;
+    width: 100%;
+    background-color: rgb(11, 10, 10);
+    display: grid;
+    grid-template-columns:1.4fr 1fr 1fr 1fr ;
+    grid-template-rows: 1.6fr 0.5fr 0.5fr 0.5fr;
+    grid-gap: 15px;
+    padding: 20px;
+
+        grid-template-areas:
+        "left topright topright topright"
+        "left bottomright1 bottomright2 bottomright3"
+        "left bottomright1 bottomright2 bottomright3"      
+        "left bottomright1 bottomright2 bottomright3";
+
+}
+
+#left{
+    background-color: rgb(220, 140, 13);
+    grid-area: left;
+    border-radius:15px;
+
+    img{
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 15px;
+    }
+    
+
+    
+}
+
+#topright{
+    background-color: rgb(182, 13, 220);
+    grid-area: topright;
+    border-radius:15px;
+
+    img{
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 15px;
+    }
+
+}
+
+#bottomright1{
+    background-color: rgb(13, 220, 182);
+    grid-area: bottomright1;
+    border-radius: 15px;
+
+    img{
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 15px;
+    }
+    
+}
+
+#bottomright2{
+    background-color: rgb(13, 182, 220);
+    grid-area: bottomright2;
+    border-radius: 15px;
+    img{
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 15px;
+    }
+}
+
+#bottomright3{
+    background-color: rgb(220, 13, 182);
+    grid-area: bottomright3;
+    border-radius: 15px;
+    img{
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 15px;
+    }
+}
+
+

@@ -1,0 +1,88 @@
+@font-face{
+    @import url('https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+    color: white;
+   
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    background-color:white;
+    display: grid;
+    grid: template columns 1fr 1fr 1fr;
+    grid-template-rows: 100px 1fr 0.5fr 0.5fr; 
+    grid-gap: 15px;
+    padding: 30px;
+    
+    
+    grid-template-areas:"header header header"
+                        "section section section"
+                        "div-left bottom-up div-right"
+                        "div-left bottom-down div-right";
+                        
+      
+}
+
+
+header{
+    background-color:  rgb(42, 36, 36);
+    grid-area: header;
+    border-radius: 20px;
+    border: 5px solid rgb(15, 0, 0);
+    padding: 25px;
+    font-size:30px;
+    display: flex;
+    justify-content: space-evenly;
+    background-size:contain, cover;
+    
+    
+}
+
+section{
+    background-color: rgb(10, 10, 77);
+    grid-area: section;
+    border-radius: 20px;
+   
+}
+
+#div-left{
+    background-color: rgb(7, 48, 84);
+    grid-area:div-left ;
+    border-radius: 20px;
+    
+}
+
+#div-right{
+    grid-area: div-right;
+    border-radius: 20px;
+    object-fit: cover;
+                     
+    
+
+}
+
+#bottom-up{
+    background-color: rgb(104, 4, 76);
+    grid-area:bottom-up ;
+    border-radius: 20px;
+   
+}
+#bottom-down{
+    background-color: rgb(104, 4, 76);
+    grid-area:bottom-down ;
+    border-radius: 20px;
+   
+}

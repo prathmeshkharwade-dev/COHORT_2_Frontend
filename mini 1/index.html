@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Grade Calculator 🎓</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎓 Smart Grade Calculator</h1>
+
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <div class="subjects">
+      <input type="number" id="sub1" placeholder="Math Marks">
+      <input type="number" id="sub2" placeholder="Science Marks">
+      <input type="number" id="sub3" placeholder="English Marks">
+      <input type="number" id="sub4" placeholder="History Marks">
+      <input type="number" id="sub5" placeholder="Computer Marks">
+    </div>
+
+    <button onclick="calculateResult()">Calculate Result</button>
+
+    <div id="result-box">
+      <h2 id="greet"></h2>
+      <p id="total"></p>
+      <p id="percent"></p>
+      <p id="grade"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

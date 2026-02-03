@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    
+    background-color: black;
+    display: flex;
+    align-items:center ;
+    justify-content: center;
+    gap:20px ;
+    flex-direction: column;
+}
+
+#box{
+    height: 100vh;
+    width: 100vw;
+    background:rgb(255, 0, 0);
+    border: 5px solid white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button{
+    margin: 20px;
+    padding: 10px 20px;
+    background: crimson;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+button:active{
+    scale: 0.95;
+    background: cornflowerblue;
+}

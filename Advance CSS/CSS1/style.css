@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1px;
+}
+
+/* @keyframes changeBgc{
+    from{
+        background-color: rgb(201, 97, 79);
+        border-radius: 20px;
+        scale: 0.7;
+    }
+    to{
+        background-color: red;
+        border-radius: 50px;
+        scale: 0.5;
+    }
+
+} */
+
+@property --bgColor{
+    syntax: "<color>" ;
+    initial-value:red ;
+    inherits: false;
+
+}
+
+@keyframes aniBgc{
+    from{
+        --bgCOlor:red;
+    }
+    to{
+        --bgColor:blue;
+    }
+}
+
+.box1{
+    height: 200px;
+    width: 400px; 
+    border:1px solid white;
+    background-color: var(--bgColor);
+    animation: aniBgc 5s;
+}
+/* .box2{
+    height: 200px;
+    width: 400px; 
+    background-color: white;
+    animation: changeBgc 3s forwards;
+} */
+
+
+

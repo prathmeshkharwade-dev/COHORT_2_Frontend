@@ -1,0 +1,79 @@
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+}
+
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  width: 340px;
+  transition: 0.3s;
+}
+
+.container:hover {
+  transform: scale(1.02);
+}
+
+h1 {
+  color: #333;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+button {
+  background-color: #667eea;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #5a67d8;
+}
+
+#result-box {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 12px;
+  display: none;
+  transition: all 0.3s ease;
+}
+
+.grade-a {
+  background-color: #a7f3d0;
+  color: #065f46;
+}
+
+.grade-b {
+  background-color: #fde68a;
+  color: #92400e;
+}
+
+.grade-c {
+  background-color: #bfdbfe;
+  color: #1e40af;
+}
+
+.grade-f {
+  background-color: #fecaca;
+  color: #991b1b;
+}

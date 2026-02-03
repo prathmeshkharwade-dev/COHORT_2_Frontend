@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: aliceblue;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+/* #box{
+    height: 200px;
+    width: 200px;
+    background-color: coral;    
+    margin: 20px;
+    border-radius: 10px;
+
+} */
+
+/* h1{
+    text-align: center;
+    margin: 20px;
+}
+body{
+    background-color: black;
+} */
+
+
+ body{
+    background: #000;
+    
+
+    
+}
+
+h2{
+    font-size: 70px;
+   
+}
+button{
+    background-color: red;
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 20px;
+
+} 

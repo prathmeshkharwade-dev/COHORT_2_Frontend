@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'helvetica neue';
+    color: white;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    background-color: black;
+    cursor: none;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: #05151d;
+}
+
+#cursor{
+    height: 40px ;
+    position: fixed;
+    transform:translate(-50%,-50%);
+
+}

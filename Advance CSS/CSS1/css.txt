@@ -1,0 +1,96 @@
+---BOX SHADOW ---
+
+.box{
+    height: 200px;
+    width: 400px;
+    background-color:rgb(189, 157, 157);
+    box-shadow: 0 0 40px red;
+}
+
+
+---TEXT SHADOW---
+
+.box{
+    height: 200px;
+    width: 400px;
+    background-color:rgb(189, 157, 157);
+    box-shadow: 0 0 40px red;
+}
+h1{
+    font-family: monospace;
+    font-size: 3rem;
+    color: white;
+    text-shadow: 0 0 50px red;
+}
+
+
+---CONIC GRADIENT---
+
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    height: 200px;
+    width: 400px;
+    background:conic-gradient(from deg , rgb(255, 255, 255),rgb(2, 2, 2));
+}
+
+
+---KEY FRAME ---
+
+@keyframes changeBgc{
+    from{
+        background-color: rgb(201, 97, 79);
+        border-radius: 0px;
+        scale: 0.7;
+    }
+    to{
+        background-color: red;
+        border-radius: 50px;
+        scale: 0.5;
+    }
+}
+.box1{
+    height: 200px;
+    width: 400px; 
+    background-color: white;
+    animation: changeBgc 3s forwards;
+}
+.box2{
+    height: 200px;
+    width: 400px; 
+    background-color: white;
+    animation: changeBgc 3s forwards;
+}
+
+
+ ----Discreate properties in css ***// study  task
+
+
+ ---@PROPERTY--
+
+ @property --bgColor{
+    syntax: "<color>" ;
+    initial-value:red ;
+    inherits: false;
+}
+
+@keyframes aniBgc{
+    from{
+        --bgCOlor:red;
+    }
+    to{
+        --bgColor:blue;
+    }
+}
+.box1{
+    height: 200px;
+    width: 400px; 
+    border:1px solid white;
+    background-color: var(--bgColor);
+    animation: aniBgc 5s;
+}

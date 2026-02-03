@@ -1,0 +1,136 @@
+@font-face {
+  font-family: anton;
+  src: url(Anton-Regular.ttf);
+}
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+#main {
+  height: 100%;
+  width: 100%;
+  background-color: rgb(216, 48, 48);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#main img {
+  height: 700px;
+  width: 500px;
+  position: relative;
+  z-index: 99;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 20px;
+}
+
+#scroll-div {
+  position: absolute;
+  top: 24%;
+  width: 100%;
+  white-space: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+#scroll-div::-webkit-scrollbar {
+  display: none;
+}
+
+#scroll-div h1 {
+  display: inline-block;
+  font-size: 160px;
+  text-transform: uppercase;
+  margin-right: 30px;
+  letter-spacing: 3px;
+  font-family: anton;
+  animation-name: scroll;
+  animation-duration: 3s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+#scroll-div2 {
+  position: absolute;
+  top: 44%;
+  width: 100%;
+  z-index: 100;
+  white-space: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+#scroll-div2::-webkit-scrollbar {
+  display: none;
+}
+
+#scroll-div2 h1 {
+  display: inline-block;
+  font-size: 160px;
+  text-transform: uppercase;
+  margin-right: 30px;
+  letter-spacing: 3px;
+  color: transparent;
+  font-family: anton;
+  -webkit-text-stroke-width: 2px;
+  -webkit-text-stroke-color: #000;
+  animation: scroll;
+  animation-duration: 3s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+#scroll-div3 {
+  position: absolute;
+  top: 64%;
+  width: 100%;
+  white-space: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+#scroll-div3::-webkit-scrollbar {
+  display: none;
+}
+
+#scroll-div3 h1 {
+  display: inline-block;
+  font-size: 160px;
+  text-transform: uppercase;
+  margin-right: 30px;
+  letter-spacing: 3px;
+  font-family: anton;
+  animation-name: scroll;
+  animation-duration: 3s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-direction: reverse;
+}
+
+#text {
+  font-size: 35px;
+  position: absolute;
+  font-family: anton;
+  width: 60%;
+  z-index: 999;
+  text-align: center;
+  top: 15%;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(-132%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}/*# sourceMappingURL=style.css.map */
